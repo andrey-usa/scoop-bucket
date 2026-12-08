@@ -1,12 +1,12 @@
 {
-  "version": "0.19.0",
+  "version": "0.19.1",
   "description": "Drive headless Chrome and Electron apps from the shell, one command per step: a native Rust CDP CLI for AI agents (accessibility-tree refs, sessions, tabs, iframes, dialogs) plus a JSON-lines serve mode.",
   "homepage": "https://andrey-usa.github.io/navigera/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/andrey-usa/navigera/releases/download/v0.19.0/navigera-x86_64-pc-windows-msvc.zip",
-      "hash": "3157e64237fcb445589fe9092504a1dcf11d61f59d3c93a8783367db36572e48"
+      "url": "https://github.com/andrey-usa/navigera/releases/download/v0.19.1/navigera-x86_64-pc-windows-msvc.zip",
+      "hash": "dfe9a0a7d7bdf0a14363ab3bd513c14e5a34ac4114ffc6addfe7e2c432148d3b"
     }
   },
   "bin": "navigera.exe",
