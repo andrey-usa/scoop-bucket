@@ -1,12 +1,12 @@
 {
-  "version": "0.11.1",
+  "version": "0.12.0",
   "description": "Compare two tables (CSV, NDJSON, Parquet) on a composite key: counts, per-column statistics and a self-contained HTML report.",
   "homepage": "https://andrey-usa.github.io/compara/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/andrey-usa/compara/releases/download/v0.11.1/compara-x86_64-pc-windows-msvc.zip",
-      "hash": "116901e67c9177aed93bbd30a3146342a0b95f4c9c2455823cd2a7e5a2c4e3d4"
+      "url": "https://github.com/andrey-usa/compara/releases/download/v0.12.0/compara-x86_64-pc-windows-msvc.zip",
+      "hash": "05a01d9eec59212d989261c6c3d56443d10c17723c7260245bcb93a2b455a49c"
     }
   },
   "bin": "compara.exe",
