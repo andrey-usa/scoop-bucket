@@ -1,12 +1,12 @@
 {
-  "version": "0.9.3",
+  "version": "0.10.0",
   "description": "Plain-text web tests that run on real Chrome through navigera: one native binary, no Node.",
   "homepage": "https://andrey-usa.github.io/bitti/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/andrey-usa/bitti/releases/download/v0.9.3/bitti-x86_64-pc-windows-msvc.zip",
-      "hash": "03d91405935dae76bfd61c438d294358f002d17f62df46575f641589d341b4ec"
+      "url": "https://github.com/andrey-usa/bitti/releases/download/v0.10.0/bitti-x86_64-pc-windows-msvc.zip",
+      "hash": "fb589a9a13a9fa2d853054fee6725323efc40800a792f921b87a0cb8f59006e9"
     }
   },
   "bin": "bitti.exe",
