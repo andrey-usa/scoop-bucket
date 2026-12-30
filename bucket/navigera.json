@@ -1,12 +1,12 @@
 {
-  "version": "0.23.4",
+  "version": "0.23.5",
   "description": "Drive Chrome and Electron apps from the command line: open pages, click, fill in forms and call APIs, one short command per step. For AI agents, scripts and people.",
   "homepage": "https://navigera.dev/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/andrey-usa/navigera/releases/download/v0.23.4/navigera-x86_64-pc-windows-msvc.zip",
-      "hash": "5668ef3dd1e9f1b21a1e857f39500dfd579c8e38d671346ed181c34cf0953488"
+      "url": "https://github.com/andrey-usa/navigera/releases/download/v0.23.5/navigera-x86_64-pc-windows-msvc.zip",
+      "hash": "48d91da7baf48fd6e9d028b78355301aa49fdd8b5f46451aabc0d5cb9a0877e8"
     }
   },
   "bin": "navigera.exe",
